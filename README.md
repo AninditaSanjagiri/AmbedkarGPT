@@ -1,5 +1,7 @@
 # AmbedkarGPT
 
+This repository is part of the internship task for Kalpit Private Limited.
+
 A minimal LangChain + ChromaDB + HuggingFaceEmbeddings + Ollama prototype that implements a command-line RAG (retrieval-augmented generation) Q&A system over a short speech excerpt by Dr. B.R. Ambedkar.
 
 This project demonstrates the core components of a RAG pipeline using only local tools (no API keys, no cloud services).
