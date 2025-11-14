@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+
+# Virtual environment
+venv/
+.env/
+
+
+# Chroma DB persistence
+chroma_db/
+
+
+# VS Code
+.vscode/
+
+
+# OS files
+.DS_Store
+Thumbs.db
